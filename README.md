@@ -61,18 +61,18 @@ World content is primarily configured through ScriptableObject assets under `Ass
 
 ## Example worlds
 
-- ![Project world one](WorldImages/Combined_44.png)
-- ![Project world two](WorldImages/Combined_47.png)
+- ![Project world one](World_Images/Combined_44.png)
+- ![Project world two](World_Images/Combined_47.png)
 
 ## Older iterations
 
-- ![Project older worlds one](WorldImages/Combined_1.png)
-- ![Project older worlds two](WorldImages/Combined_10.png)
-- ![Project older worlds three](WorldImages/Combined_18.png)
-- ![Project older worlds four](WorldImages/Combined_2.png)
-- ![Project older worlds five](WorldImages/Combined_4.png)
+- ![Project older worlds one](World_Images/Combined_1.png)
+- ![Project older worlds two](World_Images/Combined_10.png)
+- ![Project older worlds three](World_Images/Combined_18.png)
+- ![Project older worlds four](World_Images/Combined_2.png)
+- ![Project older worlds five](World_Images/Combined_4.png)
 
 ## River Tests
 
-- ![Project river world one](WorldImages/Combined_42.png)
-- ![Project river world two](WorldImages/Combined_43.png)
+- ![Project river world one](World_Images/Combined_42.png)
+- ![Project river world two](World_Images/Combined_43.png)

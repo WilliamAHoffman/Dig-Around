@@ -1,5 +1,4 @@
 using UnityEngine;
-using System.Diagnostics; //debug
 
 public class GameManager : MonoBehaviour
 {

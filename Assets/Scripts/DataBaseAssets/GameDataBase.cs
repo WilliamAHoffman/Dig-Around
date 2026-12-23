@@ -2,15 +2,6 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-/// <summary>
-/// Type-safe database for one DatabaseAsset family.
-///
-/// Unity cannot create an asset from an open generic type. Create a concrete
-/// subclass for each database, for example:
-///
-/// [CreateAssetMenu(fileName = "BlockDatabase", menuName = "Storage/Block Database")]
-/// public sealed class BlockDatabase : GameDatabase&lt;BlockDataAsset&gt; { }
-/// </summary>
 public abstract class GameDatabase<TAsset> : ScriptableObject
     where TAsset : DatabaseAsset
 {

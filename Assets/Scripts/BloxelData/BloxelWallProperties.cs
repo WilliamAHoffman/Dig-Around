@@ -1,4 +1,5 @@
 using UnityEngine;
+
 [CreateAssetMenu(
     fileName = "WallProperties",
     menuName = "World Data/Bloxels/Wall Properties"

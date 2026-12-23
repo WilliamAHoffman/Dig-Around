@@ -1,17 +1,15 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.IO;
-using System.Diagnostics; //debug
+using System.Diagnostics;
 
 public class WorldPreviewer : MonoBehaviour
 {
     public RawImage uiPreviewDisplay;
     private Texture2D previewTexture;
 
-    public RawImage uiPreviewDisplayWalls;
     private Texture2D previewTextureWalls;
 
-    public RawImage uiPreviewDisplayFloors;
     private Texture2D previewTextureFloors;
     [SerializeField] private bool onlyShowCombinedImage;
 
